@@ -25,10 +25,12 @@ The tiers are an editorial judgment layered on top of the source material, not t
 
 ## Sources & attribution
 
-The craft principles are distilled from the fantasy-writing lesson videos of one creator (referred to throughout as "Jed"), plus his book *Plotting Your Fantasy Novel*. Where that creator credits others, those attributions are preserved throughout — including K.M. Weiland, John Truby, Dan Wells, Dwight Swain, James Scott Bell, Robert McKee, Donald Maass, Brandon Sanderson, Chris Fox, Mary Robinette Kowal, Joe Abercrombie, Paul Graham, Terry Pratchett, Frank Herbert, Stephen King, and others.
+This is a growing, multi-author collection distilled from fantasy-writing lesson videos published publicly on YouTube — content those creators share for viewers to learn from and put into practice. Each principle in the library is tagged with the video and creator it came from.
 
-This library is an **editorial distillation and reorganization** created for personal writing use — a transformation of freely available lessons into a tiered, cross-referenced system — not a reproduction of any source. Full credit for the underlying craft insights belongs to those creators; please support their original work.
+The **first contributor** is a working fantasy author referred to throughout as **"Jed"** (his lesson playlists and his book *Plotting Your Fantasy Novel*). He is simply the first reference — **more educators and writers will be added over time.** Where a creator credits others, those attributions are preserved throughout — including K.M. Weiland, John Truby, Dan Wells, Dwight Swain, James Scott Bell, Robert McKee, Donald Maass, Brandon Sanderson, Chris Fox, Mary Robinette Kowal, Joe Abercrombie, Paul Graham, Terry Pratchett, Frank Herbert, Stephen King, and others.
+
+The library is an **editorial distillation and reorganization** — the tiering, cross-referencing, and synthesis are original work built on top of freely shared lessons, not a reproduction of any creator's videos or text. Credit for the underlying craft insights belongs to the educators; if their teaching helps you, support their work directly.
 
 ## Status
 
-A living project, still growing as more lesson material is integrated.
+A living, growing project. It currently distills the first contributor's playlists (plotting, worldbuilding, character, dialogue, magic, and editing) plus standalone lessons, with more creators to be integrated over time.
